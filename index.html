@@ -7,127 +7,160 @@
   <meta name="description" content="Dr. Roma Shah, B.P.T. — personalised physiotherapy at home and office across Ahmedabad.">
   <title>Flexible Physio | Dr. Roma Shah</title>
   <style>
-    :root{--teal:#064f50;--deep:#032f31;--aqua:#42d6c3;--cream:#f7f3e9;--ink:#183638;--muted:#6c8180;--gold:#c6a66b;--lime:#d8f36a}
+    :root{--teal:#064f50;--deep:#033b3d;--cream:#f7f3e9;--paper:#fffefa;--ink:#183638;--muted:#657a76;--line:#dfe7df;--sage:#dce9df;--gold:#c6a66b}
     *{box-sizing:border-box}
-    body{margin:0;min-height:100svh;display:grid;place-items:center;padding:32px 18px;background:radial-gradient(ellipse at 12% 8%,#d9eee6 0,transparent 34%),radial-gradient(ellipse at 90% 90%,#dce8cf 0,transparent 32%),#f0f1e9;font-family:Inter,ui-sans-serif,system-ui,-apple-system,"Segoe UI",sans-serif;color:var(--ink)}
-    .stage{width:min(100%,760px);perspective:1600px}
-    .hint{text-align:center;color:#607775;font-size:12px;letter-spacing:.16em;text-transform:uppercase;margin:0 0 18px}
-    .card{position:relative;width:100%;aspect-ratio:1.72;min-height:310px;max-height:470px;transform-style:preserve-3d;transition:transform .85s cubic-bezier(.2,.75,.2,1);cursor:pointer;outline:none}
-    .card.flipped{transform:rotateY(180deg)}
-    .card:focus-visible{outline:3px solid var(--aqua);outline-offset:8px;border-radius:22px}
-    .face{position:absolute;inset:0;backface-visibility:hidden;-webkit-backface-visibility:hidden;border-radius:22px;overflow:hidden;box-shadow:0 28px 70px #183b3929,0 5px 16px #183b3918}
-    .front{background:linear-gradient(132deg,#022e30 0%,#064f50 58%,#08736d 100%);color:#fff;padding:clamp(22px,5vw,48px);display:flex;flex-direction:column;justify-content:space-between}
-    .front:before,.front:after{content:"";position:absolute;border:1px solid #ffffff20;border-radius:50%;pointer-events:none}
-    .front:before{width:420px;height:420px;right:-180px;top:-235px}
-    .front:after{width:330px;height:330px;right:-110px;top:-185px}.front .brandmark{border-color:#d8f36a80;color:var(--lime);border-radius:50%}.front .brandtag{color:#d8f36a}.front .eyebrow{color:var(--lime)}.front h1{font-family:Inter,ui-sans-serif,system-ui,sans-serif;font-weight:750;letter-spacing:-.055em}.front .experience{color:var(--lime)}.front .experience:before{background:var(--lime)}.front .action.primary{background:var(--lime);border-color:var(--lime);color:#173638}
-    .topline{display:flex;align-items:center;justify-content:space-between;gap:16px;position:relative;z-index:1}
-    .brand{display:flex;align-items:center;gap:12px}
-    .brandmark{width:44px;height:44px;border:1px solid #ffffff70;border-radius:14px;display:grid;place-items:center;color:#e7d5ae;font-family:Georgia,serif;font-size:22px}
-    .brandname{font-size:13px;letter-spacing:.2em;text-transform:uppercase;font-weight:650}
-    .brandtag{font-size:9px;letter-spacing:.12em;color:#c6d9d4;margin-top:4px}
-    .bnibadge{font-size:10px;letter-spacing:.12em;color:#e8d6ad;border:1px solid #c6a66b70;border-radius:99px;padding:8px 12px;white-space:nowrap}
-    .identity{display:flex;align-items:center;gap:clamp(18px,4vw,34px);position:relative;z-index:1;margin:18px 0}
-    .portrait{width:clamp(104px,19vw,156px);aspect-ratio:4/5;flex:0 0 auto;border-radius:80px 80px 18px 18px;border:1px solid #ffffff55;background:linear-gradient(145deg,#d7e5dd,#8eaaa0);overflow:hidden;display:grid;place-items:center;color:var(--teal);font:48px Georgia,serif}
-    .portrait img{width:100%;height:100%;object-fit:cover;display:block}
-    .eyebrow{font-size:10px;letter-spacing:.2em;text-transform:uppercase;color:#b9d5ce;margin-bottom:9px}
-    h1{font:500 clamp(26px,5vw,43px)/1.08 Georgia,"Times New Roman",serif;margin:0 0 8px;letter-spacing:-.025em}
-    .qualification{font-size:13px;color:#d5e5df;letter-spacing:.04em}
-    .experience{display:inline-flex;align-items:center;gap:8px;margin-top:15px;color:#f0dcb4;font-size:11px;letter-spacing:.08em}
-    .experience:before{content:"";width:24px;height:1px;background:var(--gold)}
-    .bottom{display:flex;align-items:end;justify-content:space-between;gap:14px;position:relative;z-index:1}
-    .location{font-size:11px;color:#d0e0da;line-height:1.6}
-    .location strong{display:block;color:#fff;font-weight:550;font-size:12px}
-    .actions{display:flex;gap:8px;flex-wrap:wrap;justify-content:flex-end}
-    .action{display:inline-flex;align-items:center;gap:7px;text-decoration:none;color:#fff;border:1px solid #ffffff60;border-radius:99px;padding:10px 14px;font-size:11px;font-weight:600;transition:.2s;background:#ffffff0a}
-    .action.primary{background:var(--cream);color:var(--deep);border-color:var(--cream)}
-    .action:hover{transform:translateY(-2px);background:#ffffff20}.action.primary:hover{background:#fff}
-    .back{transform:rotateY(180deg);background:var(--cream);padding:clamp(22px,5vw,42px);display:flex;flex-direction:column;color:var(--ink)}
-    .backhead{display:flex;justify-content:space-between;align-items:start;gap:16px;border-bottom:1px solid #d9dfd4;padding-bottom:16px}
-    .backhead h2{font:500 clamp(24px,4vw,34px)/1.1 Georgia,serif;margin:0;color:var(--teal)}
-    .backhead p{font-size:10px;letter-spacing:.13em;text-transform:uppercase;color:var(--muted);margin:7px 0 0}
-    .backlogo{font:italic 27px Georgia;color:var(--teal);border:1px solid #a9c0b7;border-radius:50%;width:44px;height:44px;display:grid;place-items:center}
-    .services{display:grid;grid-template-columns:1fr 1fr;gap:0 28px;margin:13px 0 12px;flex:1}
-    .service{display:flex;align-items:center;gap:11px;border-bottom:1px solid #e0e4da;padding:10px 0;font-size:clamp(11px,1.7vw,13px);font-weight:550}
-    .number{color:#a78a57;font:italic 13px Georgia;min-width:18px}
-    .backfoot{display:flex;align-items:center;justify-content:space-between;gap:12px;padding-top:11px;color:var(--muted);font-size:10px;letter-spacing:.04em}
-    .links{display:flex;gap:14px;flex-wrap:wrap}
-    .links a{color:var(--teal);text-decoration:none;font-weight:650;border-bottom:1px solid #8db1a7;padding-bottom:2px}
-    .links a:hover{color:#15918e}
-    .tapnote{text-align:center;margin:18px 0 0;color:#71817c;font-size:12px}
-    @media(max-width:560px){
-      body{padding:22px 14px}.card{aspect-ratio:auto;min-height:560px;max-height:none}
-      .front{padding:24px}.topline{align-items:flex-start}.bnibadge{font-size:9px;padding:7px 9px}
-      .identity{align-items:flex-start;flex-direction:column;gap:15px;margin:22px 0}
-      .portrait{width:104px;aspect-ratio:1;border-radius:50%}
-      .bottom{align-items:flex-start;flex-direction:column}.actions{justify-content:flex-start}
-      .back{padding:25px;min-height:560px}.services{gap:0 14px}.service{font-size:11px;padding:12px 0}
-      .backfoot{align-items:flex-start;flex-direction:column}
+    html{scroll-behavior:smooth}
+    body{margin:0;background:var(--paper);color:var(--ink);font-family:Inter,ui-sans-serif,system-ui,-apple-system,"Segoe UI",sans-serif}
+    a{color:inherit}
+    .hero{background:var(--teal);color:#fff;position:relative;overflow:hidden}
+    .hero:after{content:"";position:absolute;width:470px;height:470px;border:1px solid #ffffff18;border-radius:50%;right:-170px;top:-260px;pointer-events:none}
+    .wrap{width:min(100% - 44px,1060px);margin:0 auto;position:relative;z-index:1}
+    .nav{height:88px;display:flex;align-items:center;justify-content:space-between;border-bottom:1px solid #ffffff24}
+    .brand{display:flex;align-items:center;gap:13px}
+    .branch{width:42px;height:42px;flex:none}
+    .brand-name{font-family:Georgia,serif;font-size:20px;letter-spacing:.01em}
+    .brand-tag{font-size:9px;letter-spacing:.19em;color:#d6e3d9;margin-top:4px;text-transform:uppercase}
+    .nav-link{font-size:12px;text-decoration:none;color:#f4f3e9;border:1px solid #ffffff66;border-radius:30px;padding:10px 16px}
+    .hero-main{display:grid;grid-template-columns:1.15fr .85fr;align-items:center;gap:60px;padding:76px 0 82px}
+    .eyebrow{font-size:11px;letter-spacing:.2em;text-transform:uppercase;color:#d6c49e;margin:0 0 18px}
+    h1{font:500 clamp(42px,6vw,68px)/1.02 Georgia,"Times New Roman",serif;letter-spacing:-.035em;margin:0;max-width:600px}
+    .intro{font-size:16px;line-height:1.8;color:#e0e9e3;max-width:490px;margin:22px 0 0}
+    .hero-actions{display:flex;gap:12px;flex-wrap:wrap;margin-top:30px}
+    .btn{display:inline-flex;align-items:center;justify-content:center;text-decoration:none;border-radius:30px;padding:13px 20px;font-size:13px;font-weight:650;transition:background .2s,transform .2s}
+    .btn:hover{transform:translateY(-2px)}
+    .btn-light{background:var(--cream);color:var(--deep)}
+    .btn-outline{border:1px solid #ffffff80;color:#fff}
+    .portrait-wrap{justify-self:end;width:min(100%,330px);position:relative}
+    .portrait-frame{aspect-ratio:4/5;border-radius:170px 170px 12px 12px;overflow:hidden;background:#c8d8ce;border:1px solid #ffffff55;display:grid;place-items:center;color:var(--teal);font:64px Georgia,serif}
+    .portrait-frame img{width:100%;height:100%;object-fit:cover;display:block}
+    .experience{position:absolute;bottom:22px;left:-38px;background:var(--cream);color:var(--teal);padding:15px 19px;border-radius:3px;box-shadow:0 8px 30px #001f1c28}
+    .experience strong{display:block;font:26px Georgia,serif}
+    .experience span{font-size:9px;letter-spacing:.13em;text-transform:uppercase}
+    .section{padding:76px 0}
+    .section-head{max-width:620px;margin-bottom:34px}
+    .section-kicker{font-size:10px;letter-spacing:.2em;text-transform:uppercase;color:#8b7958;margin:0 0 12px}
+    h2{font:500 clamp(31px,4vw,43px)/1.12 Georgia,serif;color:var(--teal);margin:0}
+    .section-desc{color:var(--muted);line-height:1.75;font-size:14px;margin:13px 0 0;max-width:580px}
+    .services{display:grid;grid-template-columns:repeat(2,1fr);border-top:1px solid var(--line)}
+    .service{display:flex;gap:15px;align-items:center;padding:19px 8px;border-bottom:1px solid var(--line);font-size:14px}
+    .service:nth-child(odd){margin-right:26px}
+    .service-no{font:italic 14px Georgia;color:#a88e60;min-width:22px}
+    .approach{background:var(--cream)}
+    .approach-grid{display:grid;grid-template-columns:1fr 1fr;gap:50px;align-items:center}
+    .approach-quote{font:italic 29px/1.35 Georgia,serif;color:var(--teal);max-width:420px}
+    .approach-copy{font-size:14px;line-height:1.9;color:#536c66}
+    .contact{background:var(--deep);color:#fff;padding:62px 0}
+    .contact-grid{display:flex;align-items:center;justify-content:space-between;gap:30px}
+    .contact h2{color:#fff}
+    .contact p{color:#d3e0d9;font-size:13px;line-height:1.7;margin:12px 0 0}
+    .contact-links{display:flex;gap:10px;flex-wrap:wrap;max-width:440px;justify-content:flex-end}
+    .contact-links a{font-size:12px;text-decoration:none;color:#fff;border:1px solid #ffffff65;border-radius:30px;padding:11px 15px}
+    .contact-links a:hover{background:#ffffff16}
+    footer{background:var(--deep);color:#a9c0b7;border-top:1px solid #ffffff20;padding:18px 0;font-size:10px;letter-spacing:.06em}
+    .footer-inner{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap}
+    @media(max-width:720px){
+      .wrap{width:min(100% - 36px,560px)}
+      .nav{height:76px}
+      .hero-main{grid-template-columns:1fr;gap:42px;padding:55px 0 65px}
+      .hero-copy{order:1}.portrait-wrap{order:0;justify-self:start;width:210px;margin-left:18px}
+      .portrait-frame{border-radius:110px 110px 10px 10px}
+      .experience{left:-18px;bottom:14px;padding:11px 14px}
+      .experience strong{font-size:22px}
+      .section{padding:58px 0}
+      .services{grid-template-columns:1fr}
+      .service:nth-child(odd){margin-right:0}
+      .approach-grid{grid-template-columns:1fr;gap:15px}
+      .approach-quote{font-size:25px}
+      .contact-grid{align-items:flex-start;flex-direction:column}
+      .contact-links{justify-content:flex-start}
     }
-    @media(prefers-reduced-motion:reduce){.card{transition:none}}
+    @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}.btn{transition:none}}
   </style>
 </head>
 <body>
-  <main class="stage">
-    <p class="hint">FLEXIBLE PHYSIO &nbsp;·&nbsp; MOVEMENT IS YOUR SUPERPOWER</p>
-    <div class="card" id="card" role="group" tabindex="0" aria-label="Flexible Physio digital business card. Activate to view services." aria-expanded="false">
-      <section class="face front" aria-label="Doctor contact details">
-        <div class="topline">
-          <div class="brand">
-            <div class="brandmark" aria-hidden="true">F</div>
-            <div><div class="brandname">Flexible Physio</div><div class="brandtag">WE BEND · WE HEAL · WE THRIVE</div></div>
-          </div>
-          <div class="bnibadge">BNI MAGNUS</div>
-        </div>
-        <div class="identity">
-          <div class="portrait"><img src="assets/doctor.jpg" alt="Dr. Roma Shah" onerror="this.remove();this.parentElement.textContent='RS'"></div>
-          <div>
-            <div class="eyebrow">MOVE WELL. LIVE FULLY.</div>
-            <h1>Dr. Roma Shah</h1>
-            <div class="qualification">B.P.T. · Physiotherapist</div>
-            <div class="experience">8+ YEARS OF EXPERIENCE</div>
-          </div>
-        </div>
-        <div class="bottom">
-          <div class="location"><strong>Personalised Physiotherapy</strong>At home &amp; office · Ahmedabad</div>
-          <div class="actions">
-            <a class="action primary" href="tel:+918866175198" aria-label="Call Dr. Roma Shah">Call</a>
-            <a class="action" href="https://wa.me/918866175198" target="_blank" rel="noopener">WhatsApp</a>
+  <header class="hero">
+    <div class="wrap">
+      <nav class="nav" aria-label="Main navigation">
+        <a class="brand" href="#" aria-label="Flexible Physio home" style="text-decoration:none">
+          <svg class="branch" viewBox="0 0 64 64" fill="none" aria-hidden="true">
+            <path d="M15 53C29 43 37 29 44 10M27 39C17 38 11 31 10 22C20 22 27 27 29 35M36 27C35 17 40 10 49 6C52 16 48 24 39 29M21 47C13 46 7 41 5 34C14 32 21 37 23 44M43 15C48 14 54 16 58 21C52 27 46 26 41 21" stroke="#e7d8b8" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+          </svg>
+          <span><span class="brand-name">Flexible Physio</span><span class="brand-tag" style="display:block">We bend · We heal · We thrive</span></span>
+        </a>
+        <a class="nav-link" href="#contact">Get in touch</a>
+      </nav>
+      <div class="hero-main">
+        <div class="hero-copy">
+          <p class="eyebrow">Personalised physiotherapy · Ahmedabad</p>
+          <h1>Move better.<br>Feel like yourself.</h1>
+          <p class="intro">Thoughtful, personalised physiotherapy to help you move with more comfort and confidence — at home or at your workplace.</p>
+          <div class="hero-actions">
+            <a class="btn btn-light" href="https://wa.me/918866175198" target="_blank" rel="noopener">Chat on WhatsApp</a>
+            <a class="btn btn-outline" href="tel:+918866175198">Call Dr. Roma</a>
           </div>
         </div>
-      </section>
-      <section class="face back" aria-label="Physiotherapy services and social links">
-        <div class="backhead">
-          <div><h2>Less pain.<br>More life.</h2><p>YOUR MOVEMENT PLAYBOOK · PHYSIOTHERAPY</p></div>
-          <div class="backlogo" aria-hidden="true">F</div>
+        <div class="portrait-wrap">
+          <div class="portrait-frame"><img src="assets/doctor.jpg" alt="Dr. Roma Shah" onerror="this.remove();this.parentElement.textContent='RS'"></div>
+          <div class="experience"><strong>8+</strong><span>Years of experience</span></div>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <section class="section" id="services">
+      <div class="wrap">
+        <div class="section-head">
+          <p class="section-kicker">How we can help</p>
+          <h2>Care that keeps you moving.</h2>
+          <p class="section-desc">Support designed around your body, your goals and your everyday life.</p>
         </div>
         <div class="services">
-          <div class="service"><span class="number">01</span>Pain Relief Therapy</div>
-          <div class="service"><span class="number">02</span>Mobility &amp; Flexibility Training</div>
-          <div class="service"><span class="number">03</span>Sports Injury Rehabilitation</div>
-          <div class="service"><span class="number">04</span>Home Visit Physiotherapy</div>
-          <div class="service"><span class="number">05</span>Post-Surgical Rehabilitation</div>
-          <div class="service"><span class="number">06</span>Corporate &amp; Office Physiotherapy</div>
-          <div class="service"><span class="number">07</span>Posture Correction</div>
-          <div class="service"><span class="number">08</span>Senior Citizen Physiotherapy</div>
+          <div class="service"><span class="service-no">01</span>Pain Relief Therapy</div>
+          <div class="service"><span class="service-no">02</span>Mobility &amp; Flexibility Training</div>
+          <div class="service"><span class="service-no">03</span>Sports Injury Rehabilitation</div>
+          <div class="service"><span class="service-no">04</span>Home Visit Physiotherapy</div>
+          <div class="service"><span class="service-no">05</span>Post-Surgical Rehabilitation</div>
+          <div class="service"><span class="service-no">06</span>Corporate &amp; Office Physiotherapy</div>
+          <div class="service"><span class="service-no">07</span>Posture Correction</div>
+          <div class="service"><span class="service-no">08</span>Senior Citizen Physiotherapy</div>
         </div>
-        <div class="backfoot">
-          <span>MOVE BETTER · FEEL BETTER · LIVE BETTER</span>
-          <nav class="links" aria-label="Find Flexible Physio online">
-            <a href="https://www.instagram.com/flexible_physio96/" target="_blank" rel="noopener">Instagram</a>
-            <a href="https://flexiblephysio.vercel.app/" target="_blank" rel="noopener">Website</a>
-            <a href="https://www.google.com/search?q=Flexible+Physio+Ahmedabad" target="_blank" rel="noopener">Google</a>
-            <a href="https://www.google.com/maps/search/?api=1&amp;query=Flexible+Physio+Ahmedabad" target="_blank" rel="noopener">Maps</a>
-          </nav>
+      </div>
+    </section>
+
+    <section class="section approach">
+      <div class="wrap approach-grid">
+        <div>
+          <p class="section-kicker">A little about our approach</p>
+          <h2>Small steps.<br>Stronger movement.</h2>
         </div>
-      </section>
-    </div>
-    <p class="tapnote">TAP TO EXPLORE SERVICES &nbsp;↗</p>
+        <div>
+          <p class="approach-quote">“We bend. We heal. We thrive.”</p>
+          <p class="approach-copy">Dr. Roma Shah, B.P.T., brings over 8 years of experience in physiotherapy. Flexible Physio offers personalised care at home and in the office across Ahmedabad, with a focus on helping people move comfortably and confidently.</p>
+          <p class="approach-copy"><strong>Member · BNI Magnus</strong></p>
+        </div>
+      </div>
+    </section>
+
+    <section class="contact" id="contact">
+      <div class="wrap contact-grid">
+        <div>
+          <p class="section-kicker" style="color:#d6c49e">Let's get you moving</p>
+          <h2>Ready to take the next step?</h2>
+          <p>Reach out to discuss your physiotherapy needs.</p>
+        </div>
+        <div class="contact-links">
+          <a href="tel:+918866175198">Call</a>
+          <a href="https://wa.me/918866175198" target="_blank" rel="noopener">WhatsApp</a>
+          <a href="https://www.instagram.com/flexible_physio96/" target="_blank" rel="noopener">Instagram</a>
+          <a href="https://flexiblephysio.vercel.app/" target="_blank" rel="noopener">Website</a>
+          <a href="https://www.google.com/maps/search/?api=1&amp;query=Flexible+Physio+Ahmedabad" target="_blank" rel="noopener">Find us</a>
+        </div>
+      </div>
+    </section>
   </main>
-  <script>
-    const card = document.getElementById('card');
-    function flipCard(){ card.classList.toggle('flipped'); card.setAttribute('aria-expanded', String(card.classList.contains('flipped'))); }
-    card.addEventListener('click', event => { if (event.target.closest('a')) return; flipCard(); });
-    card.addEventListener('keydown', event => { if (event.key === 'Enter' || event.key === ' ') { event.preventDefault(); flipCard(); } });
-  </script>
+  <footer>
+    <div class="wrap footer-inner"><span>© Flexible Physio · Dr. Roma Shah</span><span>Ahmedabad, Gujarat</span></div>
+  </footer>
 </body>
 </html>
