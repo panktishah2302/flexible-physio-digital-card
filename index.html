@@ -7,19 +7,19 @@
   <meta name="description" content="Dr. Roma Shah, B.P.T. — personalised physiotherapy at home and office across Ahmedabad.">
   <title>Flexible Physio | Dr. Roma Shah</title>
   <style>
-    :root{--teal:#064f50;--deep:#033b3d;--aqua:#20a6a5;--cream:#f7f3e9;--ink:#183638;--muted:#6c8180;--gold:#c6a66b}
+    :root{--teal:#064f50;--deep:#032f31;--aqua:#42d6c3;--cream:#f7f3e9;--ink:#183638;--muted:#6c8180;--gold:#c6a66b;--lime:#d8f36a}
     *{box-sizing:border-box}
-    body{margin:0;min-height:100svh;display:grid;place-items:center;padding:32px 18px;background:radial-gradient(ellipse at 50% 0%,#dce9e4 0,#edf1eb 42%,#e4e9e2 100%);font-family:Inter,ui-sans-serif,system-ui,-apple-system,"Segoe UI",sans-serif;color:var(--ink)}
+    body{margin:0;min-height:100svh;display:grid;place-items:center;padding:32px 18px;background:radial-gradient(ellipse at 12% 8%,#d9eee6 0,transparent 34%),radial-gradient(ellipse at 90% 90%,#dce8cf 0,transparent 32%),#f0f1e9;font-family:Inter,ui-sans-serif,system-ui,-apple-system,"Segoe UI",sans-serif;color:var(--ink)}
     .stage{width:min(100%,760px);perspective:1600px}
     .hint{text-align:center;color:#607775;font-size:12px;letter-spacing:.16em;text-transform:uppercase;margin:0 0 18px}
     .card{position:relative;width:100%;aspect-ratio:1.72;min-height:310px;max-height:470px;transform-style:preserve-3d;transition:transform .85s cubic-bezier(.2,.75,.2,1);cursor:pointer;outline:none}
     .card.flipped{transform:rotateY(180deg)}
     .card:focus-visible{outline:3px solid var(--aqua);outline-offset:8px;border-radius:22px}
     .face{position:absolute;inset:0;backface-visibility:hidden;-webkit-backface-visibility:hidden;border-radius:22px;overflow:hidden;box-shadow:0 28px 70px #183b3929,0 5px 16px #183b3918}
-    .front{background:linear-gradient(130deg,var(--deep),var(--teal) 58%,#0b6260);color:#fff;padding:clamp(22px,5vw,48px);display:flex;flex-direction:column;justify-content:space-between}
-    .front:before,.front:after{content:"";position:absolute;border:1px solid #ffffff18;border-radius:50%;pointer-events:none}
+    .front{background:linear-gradient(132deg,#022e30 0%,#064f50 58%,#08736d 100%);color:#fff;padding:clamp(22px,5vw,48px);display:flex;flex-direction:column;justify-content:space-between}
+    .front:before,.front:after{content:"";position:absolute;border:1px solid #ffffff20;border-radius:50%;pointer-events:none}
     .front:before{width:420px;height:420px;right:-180px;top:-235px}
-    .front:after{width:330px;height:330px;right:-110px;top:-185px}
+    .front:after{width:330px;height:330px;right:-110px;top:-185px}.front .brandmark{border-color:#d8f36a80;color:var(--lime);border-radius:50%}.front .brandtag{color:#d8f36a}.front .eyebrow{color:var(--lime)}.front h1{font-family:Inter,ui-sans-serif,system-ui,sans-serif;font-weight:750;letter-spacing:-.055em}.front .experience{color:var(--lime)}.front .experience:before{background:var(--lime)}.front .action.primary{background:var(--lime);border-color:var(--lime);color:#173638}
     .topline{display:flex;align-items:center;justify-content:space-between;gap:16px;position:relative;z-index:1}
     .brand{display:flex;align-items:center;gap:12px}
     .brandmark{width:44px;height:44px;border:1px solid #ffffff70;border-radius:14px;display:grid;place-items:center;color:#e7d5ae;font-family:Georgia,serif;font-size:22px}
@@ -68,7 +68,7 @@
 </head>
 <body>
   <main class="stage">
-    <p class="hint">Flexible Physio · Digital Visiting Card</p>
+    <p class="hint">FLEXIBLE PHYSIO &nbsp;·&nbsp; MOVEMENT IS YOUR SUPERPOWER</p>
     <div class="card" id="card" role="group" tabindex="0" aria-label="Flexible Physio digital business card. Activate to view services." aria-expanded="false">
       <section class="face front" aria-label="Doctor contact details">
         <div class="topline">
@@ -81,7 +81,7 @@
         <div class="identity">
           <div class="portrait"><img src="assets/doctor.jpg" alt="Dr. Roma Shah" onerror="this.remove();this.parentElement.textContent='RS'"></div>
           <div>
-            <div class="eyebrow">Your movement, our priority</div>
+            <div class="eyebrow">MOVE WELL. LIVE FULLY.</div>
             <h1>Dr. Roma Shah</h1>
             <div class="qualification">B.P.T. · Physiotherapist</div>
             <div class="experience">8+ YEARS OF EXPERIENCE</div>
@@ -97,7 +97,7 @@
       </section>
       <section class="face back" aria-label="Physiotherapy services and social links">
         <div class="backhead">
-          <div><h2>Care that keeps<br>you moving.</h2><p>Physiotherapy services</p></div>
+          <div><h2>Less pain.<br>More life.</h2><p>YOUR MOVEMENT PLAYBOOK · PHYSIOTHERAPY</p></div>
           <div class="backlogo" aria-hidden="true">F</div>
         </div>
         <div class="services">
@@ -111,7 +111,7 @@
           <div class="service"><span class="number">08</span>Senior Citizen Physiotherapy</div>
         </div>
         <div class="backfoot">
-          <span>Move Better · Feel Better · Live Better</span>
+          <span>MOVE BETTER · FEEL BETTER · LIVE BETTER</span>
           <nav class="links" aria-label="Find Flexible Physio online">
             <a href="https://www.instagram.com/flexible_physio96/" target="_blank" rel="noopener">Instagram</a>
             <a href="https://flexiblephysio.vercel.app/" target="_blank" rel="noopener">Website</a>
@@ -121,7 +121,7 @@
         </div>
       </section>
     </div>
-    <p class="tapnote">Tap or click the card to turn it over</p>
+    <p class="tapnote">TAP TO EXPLORE SERVICES &nbsp;↗</p>
   </main>
   <script>
     const card = document.getElementById('card');
